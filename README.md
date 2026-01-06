@@ -18,7 +18,8 @@ Can we accurately classify news articles as real or fake using text-based featur
 - Jupyter Notebook
 
 ## Dataset
-- Source: Kaggle Fake News Classification Dataset  
+- Source: Kaggle Fake News Classification Dataset
+  https://www.kaggle.com/datasets/saurabhshahane/fake-news-classification
 - Total articles: **72,134**
   - Real: 35,028
   - Fake: 37,106
